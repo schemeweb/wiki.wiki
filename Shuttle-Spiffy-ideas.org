@@ -1,0 +1,9 @@
+- Support both the ~make-dispatcher~ approach Shuttle uses and the
+  next-handler approach that Spiffy uses.
+- Support dispatching on these, too:
+  - headers
+  - host
+- Instead of taking a thunk, take either a string or a procedure that
+  takes a port to which to write.
+- Instead of returning multiple values from the dispatcher, return a
+  response object that encapsulates those values.
