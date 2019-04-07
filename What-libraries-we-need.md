@@ -69,3 +69,7 @@ chibi-html-parser ([code tar.gz](http://snow-fort.org/s/gmail.com/alexshinn/chib
 ### Scheme subset that compiles to JavaScript
 
 Several options already?
+
+### React/Elm Architecture/Virtual DOM in Scheme
+
+Nothing yet?
