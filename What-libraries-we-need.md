@@ -52,6 +52,8 @@ https://bugs.call-cc.org/browser/project/release/5/uri-common/trunk
 
 ### URL router/dispatcher
 
+Arthur and Peter (@ecraven) each have a domain-specific language for this.
+
 ### JSON parser and generator
 
 ### XML/XHTML/HTML from S-expressions (SXML)
