@@ -35,6 +35,14 @@ query:
 * association list mapping strings to strings
 * what to do with duplicate keys?
 
+### Procedure uri-raw-path-as-list
+
+### Procedure uri-raw-as-string
+
+### Procedure uri-raw-query-as-alist
+
+### Procedure uri-raw-query-as-string
+
 ## Mailto URI
 
 ## SSH URI
