@@ -119,3 +119,21 @@ I'm not wedded to any of this, but I've found some aspects of it particularly us
  * returning a thunk so that the actual work can be done later,  allowing the containing server to decide on things like whether  to chunk results
 
  * the fact that it's easy to write procedures that use  composition to add things like authentication to requests.  (Logging is built into Shuttle, but it could be added this way,  too.) 
+
+## Tree-based route definitions
+
+The Ruby router [Roda](https://roda.jeremyevans.net/) specifies the URL structure as a tree instead of a list. So instead of:
+
+    ("users")
+    ("users" name)
+    ("users" name "favorites")
+    ("users" name "settings")
+
+You have:
+
+    ("users"
+     (name
+      ("favorites")
+      ("settings")))
+
+This reduces duplication in the definitions and is easily composable: a subtree can come from a library, or from another module of the app. The main drawback is that deeply nested routes can be somewhat hard to read.
