@@ -55,6 +55,8 @@ https://bugs.call-cc.org/browser/project/release/5/uri-common/trunk
 
 ### URL router/dispatcher
 
+https://docs.racket-lang.org/web-server/dispatch.html
+
 Arthur and Peter (@ecraven) each have a domain-specific language for this.
 
 ### MIME type detector
