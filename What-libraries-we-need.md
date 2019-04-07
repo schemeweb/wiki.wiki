@@ -69,6 +69,14 @@ https://github.com/fourthbit/spheres/blob/master/spheres/net/mime.scm
 
 ### JSON parser and generator
 
+https://akkuscm.org/packages/(macduffie%20json)/
+
+https://akkuscm.org/packages/(thunknyc%20json)/
+
+https://akkuscm.org/packages/json-tools/
+
+https://github.com/fourthbit/spheres/blob/master/spheres/dataformat/json.scm
+
 ### XML/XHTML/HTML from S-expressions (SXML)
 
 * The [SSAX](http://ssax.sourceforge.net/) project.
