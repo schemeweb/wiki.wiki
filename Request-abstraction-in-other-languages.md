@@ -17,3 +17,5 @@ Documentation: https://golang.org/pkg/net/http/
 Specification: https://www.python.org/dev/peps/pep-3333/
 
 ## Ruby: Rack
+
+Specification: https://www.rubydoc.info/github/rack/rack/file/SPEC
