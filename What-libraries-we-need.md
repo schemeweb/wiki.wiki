@@ -8,6 +8,8 @@ This is the suggested factoring of the web stack into libraries. Feel free to ma
 
 ### CGI
 
+https://github.com/shirok/Gauche-makiki/blob/master/makiki/cgi.scm
+
 ### SimpleCGI
 
 ### FastCGI
