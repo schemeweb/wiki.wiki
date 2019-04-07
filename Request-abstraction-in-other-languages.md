@@ -1,5 +1,7 @@
 ## Clojure: Ring
 
+GitHub: https://github.com/ring-clojure/ring
+
 ## Common Lisp: Clack
 
 Documentation: http://quickdocs.org/clack/
