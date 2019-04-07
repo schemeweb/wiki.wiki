@@ -12,17 +12,9 @@ https://wiki.call-cc.org/eggref/5/http-client
 
 * Not really needed for the server but a de-facto standard HTTP client would be useful anyway.
 
-### HTTP server
+### HTTP server/CGI/SCGI/FastCGI
 
 (These are collected on the [[Web server implementation types]] page)
-
-### CGI
-
-https://github.com/shirok/Gauche-makiki/blob/master/makiki/cgi.scm
-
-### SimpleCGI
-
-### FastCGI
 
 ### Crypto for HTTPS et.al.
 
