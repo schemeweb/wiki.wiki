@@ -8,9 +8,9 @@ https://wiki.call-cc.org/eggref/5/intarweb
 
 ### HTTP client
 
-* Not really needed for the server but a de-facto standard HTTP client would be useful anyway.
-
 https://wiki.call-cc.org/eggref/5/http-client
+
+* Not really needed for the server but a de-facto standard HTTP client would be useful anyway.
 
 ### HTTP server
 
