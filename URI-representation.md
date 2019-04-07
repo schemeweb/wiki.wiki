@@ -49,9 +49,13 @@ query:
 
 Supports the *uri-username*, *uri-password*, *uri-host* and *uri-port* accessors.
 
+### Procedure uri-path
+
 ### Procedure uri-raw-path-as-list
 
 ### Procedure uri-raw-path-as-string
+
+### Procedure uri-query
 
 ### Procedure uri-raw-query-as-alist
 
