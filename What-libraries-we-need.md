@@ -61,6 +61,8 @@ Arthur and Peter (@ecraven) each have a domain-specific language for this.
 
 https://github.com/fourthbit/spheres/blob/master/spheres/net/mime-types.scm
 
+https://github.com/mime-types/mime-types-data
+
 ### MIME parser and generator
 
 https://github.com/fourthbit/spheres/blob/master/spheres/net/mime.scm
