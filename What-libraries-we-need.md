@@ -30,6 +30,8 @@ https://wiki.call-cc.org/eggref/4/websockets | https://bitbucket.org/thomashintz
 
 This would be a good for a SRFI because the things below request level can be implemented in a plethora of different ways ([[Web server implementation types]]).
 
+Draft specification on the [[Request abstraction]] page.
+
 ---
 
 ## Above request level
