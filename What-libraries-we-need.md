@@ -36,7 +36,7 @@ Draft specification on the [[Request abstraction]] page.
 
 ## Above request level
 
-### URL-encode and URL-decode strings
+### URL percent encoding
 
 https://github.com/fourthbit/spheres/blob/master/spheres/net/url.scm
 
