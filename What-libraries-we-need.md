@@ -4,6 +4,8 @@ This is the suggested factoring of the web stack into libraries. Feel free to ma
 
 ### HTTP parsing
 
+https://wiki.call-cc.org/eggref/5/intarweb
+
 ### HTTP server
 
 ### CGI
