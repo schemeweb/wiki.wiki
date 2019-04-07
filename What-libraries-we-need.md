@@ -45,6 +45,7 @@ https://bugs.call-cc.org/browser/project/release/5/uri-common/trunk
 * Should build on the generic URI library.
 * Full decoding of URI components (e.g. turn `%3A` into `:`).
 * Keep the original generic URI around so users can still access it for specialized uses.
+* Encoding of querystrings should default to `x-www-form-urlencoded` but with a customizable separator (ampersand versus semicolon, etc)
 
 ### URL router/dispatcher
 
