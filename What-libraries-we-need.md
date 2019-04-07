@@ -16,7 +16,7 @@ This is the suggested factoring of the web stack into libraries. Feel free to ma
 
 ## HTTP request abstraction
 
-This would be a good for a SRFI because the things below request level can be implemented in a plethora of different ways (pure Scheme web server, pure C server, C/Scheme combination, Apache module, CGI, etc.)
+This would be a good for a SRFI because the things below request level can be implemented in a plethora of different ways ([[Web server implementation types]]).
 
 ---
 
