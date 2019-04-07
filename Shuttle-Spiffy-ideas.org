@@ -16,3 +16,4 @@ These are ideas based on a discussion of the differences between Arthur Gleckler
   takes a port to which to write.
 - Instead of returning multiple values from the dispatcher, return a
   response object that encapsulates those values.
+- Defer figuring out how to handle Range requests.
