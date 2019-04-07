@@ -6,7 +6,11 @@ This is the suggested factoring of the web stack into libraries. Feel free to ma
 
 ### HTTP server
 
-### CGI/SimpleCGI/FastCGI
+### CGI
+
+### SimpleCGI
+
+### FastCGI
 
 ### Crypto for HTTPS et.al.
 
