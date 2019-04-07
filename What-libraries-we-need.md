@@ -26,6 +26,8 @@ https://github.com/shirok/Gauche-makiki/blob/master/makiki/cgi.scm
 
 ### Crypto for HTTPS et.al.
 
+https://weinholt.se/industria/ (crypto implementations in R6RS)
+
 ### WebSockets
 
 ---
