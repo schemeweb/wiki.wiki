@@ -22,6 +22,8 @@ https://weinholt.se/industria/ (crypto implementations in R6RS)
 
 ### WebSockets
 
+https://wiki.call-cc.org/eggref/4/websockets | https://bitbucket.org/thomashintz/websockets/src
+
 ---
 
 ## HTTP request abstraction
