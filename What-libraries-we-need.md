@@ -67,6 +67,8 @@ https://github.com/mime-types/mime-types-data
 
 ### MIME parser and generator
 
+https://docs.racket-lang.org/net/mime.html
+
 https://github.com/fourthbit/spheres/blob/master/spheres/net/mime.scm
 
 ### JSON parser and generator
