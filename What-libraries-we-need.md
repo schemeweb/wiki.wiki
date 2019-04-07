@@ -14,6 +14,8 @@ https://wiki.call-cc.org/eggref/5/http-client
 
 ### HTTP server
 
+(These are collected on the [[Web server implementation types]] page)
+
 ### CGI
 
 https://github.com/shirok/Gauche-makiki/blob/master/makiki/cgi.scm
