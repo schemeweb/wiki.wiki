@@ -14,6 +14,8 @@ https://github.com/shirok/Gauche-makiki/blob/master/makiki.scm
 
 ## CGI script
 
+https://github.com/shirok/Gauche-makiki/blob/master/makiki/cgi.scm
+
 ## SCGI (aka SimpleCGI)
 
 ## FastCGI
