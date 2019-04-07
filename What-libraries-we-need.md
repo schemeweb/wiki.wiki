@@ -34,8 +34,6 @@ This would be a good for a SRFI because the things below request level can be im
 
 ## Above request level
 
-### MIME type detector
-
 ### Fully generic URI parser, generator and representation
 
 https://bugs.call-cc.org/browser/project/release/5/uri-generic/trunk
@@ -52,6 +50,8 @@ https://bugs.call-cc.org/browser/project/release/5/uri-common/trunk
 ### URL router/dispatcher
 
 Arthur and Peter (@ecraven) each have a domain-specific language for this.
+
+### MIME type detector
 
 ### JSON parser and generator
 
