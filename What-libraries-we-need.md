@@ -30,9 +30,17 @@ This would be a good for a SRFI because the things below request level can be im
 
 ## Above request level
 
-### URL parser, generator and representation
+### Fully generic URI parser, generator and representation
 
-Need a way to have "full" decoding of URI components, but in a lossless way so the original component can be recovered if necessary.
+https://bugs.call-cc.org/browser/project/release/5/uri-generic/trunk
+
+### Friendly parser, generator and representation for common URI schemes
+
+https://bugs.call-cc.org/browser/project/release/5/uri-common/trunk
+
+* Should build on the generic URI library.
+* Full decoding of URI components (e.g. turn `%3A` into `:`).
+* Keep the original generic URI around so users can still access it for specialized uses.
 
 ### URL router/dispatcher
 
