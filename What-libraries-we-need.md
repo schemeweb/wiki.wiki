@@ -60,6 +60,8 @@ https://bugs.call-cc.org/browser/project/release/5/uri-common/trunk
 
 ### Tag soup HTML parser
 
+chibi-html-parser ([code tar.gz](http://snow-fort.org/s/gmail.com/alexshinn/chibi/html-parser/0.5.7/chibi-html-parser-0.5.7.tgz) | [docs](http://snow-fort.org/s/gmail.com/alexshinn/chibi/html-parser/0.5.7/index.html))
+
 ### CSS from S-expressions
 
 ### HTML/CSS/anything else from text templates
