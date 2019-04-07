@@ -6,6 +6,8 @@ GitHub: https://github.com/ring-clojure/ring
 
 Documentation: http://quickdocs.org/clack/
 
+Request object: http://quickdocs.org/clack/api#package-CLACK.REQUEST
+
 GitHub: https://github.com/fukamachi/clack
 
 ## Go: net/http
