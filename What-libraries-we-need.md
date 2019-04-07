@@ -73,4 +73,8 @@ https://wiki.call-cc.org/eggref/5/scss | https://bitbucket.org/DerGuteMoritz/scs
 
 ### Scheme subset that compiles to JavaScript
 
-Several options already? See http://ceaude.twoticketsplease.de/js-lisps.html for an overview of available options in 2012.
+Available options in 2012: http://ceaude.twoticketsplease.de/js-lisps.html
+
+### React/Elm Architecture/Virtual DOM in Scheme
+
+No framework yet?
