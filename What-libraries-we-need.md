@@ -57,6 +57,8 @@ Arthur and Peter (@ecraven) each have a domain-specific language for this.
 
 ### XML/XHTML/HTML from S-expressions (SXML)
 
+* The [SSAX](http://ssax.sourceforge.net/) project.
+
 ### XML/XHTML parser
 
 ### Tag soup HTML parser
