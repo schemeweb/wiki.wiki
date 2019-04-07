@@ -37,7 +37,7 @@ query:
 
 ### Procedure uri-raw-path-as-list
 
-### Procedure uri-raw-as-string
+### Procedure uri-raw-path-as-string
 
 ### Procedure uri-raw-query-as-alist
 
