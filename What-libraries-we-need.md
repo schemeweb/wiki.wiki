@@ -24,6 +24,8 @@ This would be a good for a SRFI because the things below request level can be im
 
 ### URL parser, generator and representation
 
+Need a way to have "full" decoding of URI components, but in a lossless way so the original component can be recovered if necessary.
+
 ### URL router/dispatcher
 
 ### JSON parser and generator
