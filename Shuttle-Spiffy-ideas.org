@@ -1,3 +1,5 @@
+These are ideas based on a discussion of the differences between Arthur Gleckler's unpublished Shuttle web server and Peter Bex's Spiffy web server.
+
 - Support both the ~make-dispatcher~ approach Shuttle uses and the
   next-handler approach that Spiffy uses.
 - Support dispatching on these, too:
