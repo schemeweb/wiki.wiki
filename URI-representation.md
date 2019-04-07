@@ -66,3 +66,29 @@ The mailto syntax can encode arbitrary RFC 822 header fields. But [RFC 2368](htt
 ### Procedure mailto-uri-body
 
 ## SSH URI
+
+### Procedure make-ssh-uri
+
+    (make-ssh-uri <keyword arguments>)
+
+Keyword arguments:
+
+username: <string or #f>
+
+password: <string or #f>  -- do SSH URIs allow passwords?
+
+host: <string or #f>
+
+port: <positive integer or string/symbol or #f>
+
+ssh-params: <alist or #f>
+
+### Procedure uri-username
+
+### Procedure uri-password
+
+### Procedure uri-host
+
+### Procedure uri-port
+
+### procedure uri-ssh-params
