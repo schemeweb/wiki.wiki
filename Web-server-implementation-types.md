@@ -2,7 +2,7 @@
 
 ## HTTP server written in Scheme/C/C++
 
-## HTTP server written fully C/C++ with Scheme bindings
+## HTTP server written in C/C++ with Scheme bindings
 
 ## Apache module
 
