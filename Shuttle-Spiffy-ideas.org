@@ -1,7 +1,14 @@
 These are ideas based on a discussion of the differences between Arthur Gleckler's unpublished Shuttle web server and Peter Bex's Spiffy web server.
 
 - Support both the ~make-dispatcher~ approach Shuttle uses and the
-  next-handler approach that Spiffy uses.
+  next-handler approach that Spiffy uses.  Here's a rough example:
+
+#+BEGIN_EXAMPLE
+(define router (make-request-router))
+(register-route! router '("foo" "bar") (lambda (request) ...))
+(add-handler! (request-router-handler router))
+#+END_EXAMPLE
+
 - Support dispatching on these, too:
   - headers
   - host
