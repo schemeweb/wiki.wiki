@@ -45,4 +45,18 @@ query:
 
 ## Mailto URI
 
+### Procedure make-mailto-uri
+
+    (make-mailto-uri <keyword arguments>)
+
+Keyword arguments:
+
+to: <string, or list of zero or more strings, or #f> -- the email addesses to send to
+
+subject: <string or #f>
+
+body: <string or #f>
+
+The mailto syntax can encode arbitrary RFC 822 header fields. But [RFC 2368](https://tools.ietf.org/html/rfc2368) says that *Only the Subject, Keywords, and Body headers are believed to be both safe and useful.* In addition, the mailto scheme says that "body" is part of the "header" which is misleading terminology. So maybe it's better to have *subject* and *body* as their own arguments and not have a generic header argument.
+
 ## SSH URI
