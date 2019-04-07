@@ -1,5 +1,9 @@
 ## HTTP server written in Scheme
 
+These servers get only TCP sockets and build up the whole stack from there.
+
+https://github.com/shirok/Gauche-makiki/blob/master/makiki.scm
+
 ## HTTP server written in Scheme and C/C++
 
 ## HTTP server written in C/C++ with Scheme bindings
