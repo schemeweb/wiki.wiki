@@ -2,6 +2,10 @@
 
 ## Common Lisp: Clack
 
+Documentation: http://quickdocs.org/clack/
+
+GitHub: https://github.com/fukamachi/clack
+
 ## Go: net/http
 
 Documentation: https://golang.org/pkg/net/http/
