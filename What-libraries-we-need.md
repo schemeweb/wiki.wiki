@@ -65,6 +65,10 @@ chibi-html-parser ([code tar.gz](http://snow-fort.org/s/gmail.com/alexshinn/chib
 
 ### CSS from S-expressions
 
+SCSS from WebIt!, ported to CHICKEN:
+
+https://wiki.call-cc.org/eggref/5/scss | https://bitbucket.org/DerGuteMoritz/scss/src
+
 ### HTML/CSS/anything else from text templates
 
 ### Scheme subset that compiles to JavaScript
