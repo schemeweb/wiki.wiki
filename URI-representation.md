@@ -29,7 +29,11 @@ path:
 * list of zero or more strings
 * the first string is usually "/"
 * may contain zero-length strings "" given in "fully decoded" friendly URL syntax
-* query: association list mapping strings to strings what to do with duplicate keys?
+
+query:
+
+* association list mapping strings to strings
+* what to do with duplicate keys?
 
 ## Mailto URI
 
