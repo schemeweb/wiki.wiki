@@ -1,4 +1,4 @@
-In principle, all common URI schemes (HTTP, FTP, etc.) are based on a generic URI syntax. In practice, things are so complicated that it may be best to have a separate object for each URI scheme. Peter Bex knows a lot about the edge cases and compatibility problems with URIs.
+In principle, most of the popular URI schemes (HTTP, FTP, etc.) are based on a common URI syntax which is itself a specialization of an even more generic URI syntax. In practice, things are so complicated that it may be best to have a separate object for each URI scheme. Peter Bex knows a lot about the edge cases and compatibility problems with URIs.
 
 Should URI objects be mutable or immutable? Discussion ongoing on mailing list.
 
