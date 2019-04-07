@@ -1,37 +1,45 @@
 This is the suggested factoring of the web stack into libraries. Feel free to make changes. Let's discuss on the `schemeweb` mailing list.
 
-## HTTP parsing
+## Below request level
 
-## HTTP server
+### HTTP parsing
 
-## CGI/SimpleCGI/FastCGI
+### HTTP server
 
-## Crypto for HTTPS et.al.
+### CGI/SimpleCGI/FastCGI
 
-## WebSockets
+### Crypto for HTTPS et.al.
+
+### WebSockets
+
+---
 
 ## HTTP request abstraction
 
 This would be a good for a SRFI due to plethora of implementation strategies.
 
-## URL parser, generator and representation
+---
 
-## URL router/dispatcher
+## Above request level
 
-## JSON parser and generator
+### URL parser, generator and representation
 
-## XML/XHTML/HTML from S-expressions (SXML)
+### URL router/dispatcher
 
-## XML/XHTML parser
+### JSON parser and generator
 
-## Tag soup HTML parser
+### XML/XHTML/HTML from S-expressions (SXML)
 
-## CSS from S-expressions
+### XML/XHTML parser
 
-## HTML/CSS/anything else from text templates
+### Tag soup HTML parser
 
-## MIME type detector
+### CSS from S-expressions
 
-## Scheme subset that compiles to JavaScript
+### HTML/CSS/anything else from text templates
+
+### MIME type detector
+
+### Scheme subset that compiles to JavaScript
 
 Several options already?
