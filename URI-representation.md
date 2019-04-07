@@ -2,6 +2,16 @@ In principle, most of the popular URI schemes (HTTP, FTP, etc.) are based on a c
 
 Should URI objects be mutable or immutable? Discussion ongoing on mailing list.
 
+## Accessors supported by many URI schemes
+
+### Procedure uri-username
+
+### Procedure uri-password
+
+### Procedure uri-host
+
+### Procedure uri-port
+
 ## Generic URI
 
    (make-generic-uri)
@@ -34,6 +44,10 @@ query:
 
 * association list mapping strings to strings
 * what to do with duplicate keys?
+
+### Common accessors
+
+Supports the *uri-username*, *uri-password*, *uri-host* and *uri-port* accessors.
 
 ### Procedure uri-raw-path-as-list
 
@@ -83,12 +97,8 @@ port: <positive integer or string/symbol or #f>
 
 ssh-params: <alist or #f>
 
-### Procedure uri-username
+### Common accessors
 
-### Procedure uri-password
-
-### Procedure uri-host
-
-### Procedure uri-port
+Supports the *uri-username*, *uri-password*, *uri-host* and *uri-port* accessors.
 
 ### procedure uri-ssh-params
