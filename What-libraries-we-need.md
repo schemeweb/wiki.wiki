@@ -38,7 +38,7 @@ Draft specification on the [[Request abstraction]] page.
 
 ### URL-encode and URL-decode strings
 
-https://github.com/fourthbit/spheres/blob/2cbfed49c1085eb217b517745df215438c7446a7/spheres/net/url.scm
+https://github.com/fourthbit/spheres/blob/master/spheres/net/url.scm
 
 ### Fully generic URI parser, generator and representation
 
@@ -58,6 +58,12 @@ https://bugs.call-cc.org/browser/project/release/5/uri-common/trunk
 Arthur and Peter (@ecraven) each have a domain-specific language for this.
 
 ### MIME type detector
+
+https://github.com/fourthbit/spheres/blob/master/spheres/net/mime-types.scm
+
+### MIME parser and generator
+
+https://github.com/fourthbit/spheres/blob/master/spheres/net/mime.scm
 
 ### JSON parser and generator
 
