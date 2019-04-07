@@ -34,6 +34,8 @@ This would be a good for a SRFI because the things below request level can be im
 
 ## Above request level
 
+### MIME type detector
+
 ### Fully generic URI parser, generator and representation
 
 https://bugs.call-cc.org/browser/project/release/5/uri-generic/trunk
@@ -45,7 +47,6 @@ https://bugs.call-cc.org/browser/project/release/5/uri-common/trunk
 * Should build on the generic URI library.
 * Full decoding of URI components (e.g. turn `%3A` into `:`).
 * Keep the original generic URI around so users can still access it for specialized uses.
-* Encoding of querystrings should default to `x-www-form-urlencoded` but with a customizable separator (ampersand versus semicolon, etc)
 
 ### URL router/dispatcher
 
@@ -64,8 +65,6 @@ chibi-html-parser ([code tar.gz](http://snow-fort.org/s/gmail.com/alexshinn/chib
 ### CSS from S-expressions
 
 ### HTML/CSS/anything else from text templates
-
-### MIME type detector
 
 ### Scheme subset that compiles to JavaScript
 
