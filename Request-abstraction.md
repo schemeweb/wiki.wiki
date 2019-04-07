@@ -11,7 +11,7 @@ Would be good to specify in an SRFI.
 
 Calling convention could be just:
 
-    (my-request-handler env) => (http-status http-header-alist response-body) of #f
+    (my-request-handler env) => (http-status http-header-alist response-body) or #f
 
 Env would be an object representing both the request and the response. Clack in Common Lisp has that.
 
