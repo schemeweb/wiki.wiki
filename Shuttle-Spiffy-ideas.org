@@ -17,3 +17,4 @@ These are ideas based on a discussion of the differences between Arthur Gleckler
 - Instead of returning multiple values from the dispatcher, return a
   response object that encapsulates those values.
 - Defer figuring out how to handle Range requests.
+- When using the next-handler approach, it's possible to affect the behavior of "downstream" handlers by parameterizing the call to =next-handler=.  That way, an early handler could install authentication, for example, that affects all later handlers.
