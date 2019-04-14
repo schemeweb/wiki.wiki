@@ -1,5 +1,3 @@
-# frontend
-
 Review of existing work related to building frontend using Scheme
 programming language.
 
