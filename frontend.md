@@ -121,3 +121,6 @@ Here the event loop:
 ## mixed
 
 ## others
+
+- Scheme HOP
+- ClojureScript om and reframe
