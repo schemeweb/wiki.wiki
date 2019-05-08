@@ -113,10 +113,13 @@ A data URI does not refer to a resource, but has the resource entity-body encode
 
 Formats:
 
+
+```
 1. data:<media-type>,<%-escaped-octets>
 2. data:<media-type>;base64,<base64-encoded-octets>
 3. data:<media-type>;charset=<encoding>,<%-escaped-octets>
 4. data:<media-type>;charset=<encoding>;base64,<base64-encoded-octets>
+```
 
 Constructor takes a media-type and a bytevector or string.
  * If the second argument is a bytevector
