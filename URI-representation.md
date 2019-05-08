@@ -119,12 +119,12 @@ Formats:
 4. data:<media-type>;charset=<encoding>;base64,<base64-encoded-octets>
 
 Constructor takes a media-type and a bytevector or string.
-If the second argument is a bytevector
-  * Generate %-encoding and base64 encoding and see which is shortest
-  * Return format 1 or 2 accordingly
-If the second argument is a string:
-  * Encode in UTF-8
-  * Generate %-encoding and base64 encoding and see which is shortest
-  * Return format 3 or 4 accordingly
+ * If the second argument is a bytevector
+   * Generate %-encoding and base64 encoding and see which is shortest
+   * Return format 1 or 2 accordingly
+ * If the second argument is a string:
+   * Encode in UTF-8
+   * Generate %-encoding and base64 encoding and see which is shortest
+   * Return format 3 or 4 accordingly
 
 Accessors: media type, string-content, bytevector-content (better names needed)
