@@ -10,7 +10,7 @@ GNU Guile default web server is synchronous. Here how one usually use it:
 
 ```scheme
 (define (index)
-  (values '((content-type . (text/html)))
+  (values '((content-type . (text/html))
           (lambda (port) (sxml->html sxml port))))
 
 (define (handler request body)
