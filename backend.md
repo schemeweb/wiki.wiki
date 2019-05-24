@@ -6,7 +6,7 @@ Backend webdev in Scheme.
 
 GNU Guile default web server is synchronous. Here how one usually use it:
 
-```
+```scheme
 (define (index)
   (values '((content-type . (text/html)))
           (lambda (port) (sxml->html sxml port))))
@@ -44,7 +44,7 @@ The handler has the following interface:
 
 Where `headers` is an association list with the headers and `response-body` is a string or a procedure that takes a port as first argument. GNU Guile doesn't support streaming response but it could be done with the above interface.
 
-### Chicken spiffy
+### Chicken Spiffy
 
 ### Racket
 
