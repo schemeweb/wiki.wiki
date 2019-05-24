@@ -69,6 +69,22 @@ The problem with that interface is that, as of yet, the web server is not config
 
 ### Chicken Spiffy
 
+Here is an example code for achieving the same using Spiffy:
+
+```scheme
+(import spiffy intarweb uri-common)
+
+(vhost-map `(("example.com"
+               . ,(lambda (continue)
+                    (let* ((old-u (request-uri (current-request)))
+                           (new-u (update-uri old-u host: "www.example.com")))
+                      (with-headers `((location ,new-u))
+                        (lambda () (send-status 'moved-permanently))))))
+             ("www.example.com" . ,(lambda (continue) (continue)))))
+
+(start-server)
+```
+
 ### Racket
 
 ## CGI et al.
