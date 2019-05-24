@@ -91,6 +91,14 @@ Here is an example code for achieving the same using Spiffy:
 
 ...
 
-## Others
+## HTTP Client
 
-???
+### GNU Guile
+
+The interface is straigthforward:
+
+```scheme
+(http-get "https://gnu.org" [socket])
+```
+
+That is you can pass an existing open socket or leave it and it will open a socket for you.
