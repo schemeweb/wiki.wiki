@@ -6,6 +6,8 @@ programming language.
 The idea here is to render the html that will be used by the browser
 in the server.
 
+* Can [Hop](https://en.wikipedia.org/wiki/Hop_(software)) do this?
+
 ### Scheme XML
 
 Scheme SXML looks like the following:
