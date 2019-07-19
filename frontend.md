@@ -20,6 +20,8 @@ Scheme SXML looks like the following:
     (h1 "Hello, " (b "scheme") "web!")))
 ```
 
+### Skribe
+
 There is variation of that sxml syntax that is based on skribe reader
 syntax that allows to easily embed tags inside strings delimited by
 square brackets using a comma to escape the enclosing string.  The
@@ -46,7 +48,7 @@ webdev that happens in walled gardens behind login pages
 ie. entreprise applications. Those are not meant to be indexed by
 search engines.
 
-### forward.scm
+### forward.scm using BiwaScheme JavaScript intrepreter
 
 - [website](https://hyperdev.fr/defunct-forward.scm/)
 - [github](https://github.com/amirouche/defunct-forward.scm)
@@ -98,27 +100,47 @@ rendering but [browser actually do not implement Tail Call
 Optimization](https://git.io/fjmgw). Which makes the use of a Scheme
 interpreter not pratical.
 
-### cons
+### ff.scm on chibi-scheme webassembly build
 
-- [website](http://scheme-lang.com/cons/)
-- [github](https://github.com/amirouche/scheme-lang/tree/master/cons)
+- [github](https://github.com/scheme-live/ff.scm)
+- [website](https://scheme-live.github.io/ff.scm/)
 
-This approach rely on chibi scheme wasm build. It use ReactJS. It does
-not support XHR as of yet.
+This approach rely on chibi scheme wasm build. It use ReactJS. It does support
+XHR. But it crash on chrome / chromium. Also it is somewhat big around 5MB.
 
 Here the event loop:
 
 ```scheme
 (define (create-app init view)
-  (let ((model (init))
-        (callbacks '()))
-      (let loop ()
-        (set! callbacks (render! model))
+  (let ((model (okvs 'in-memory)))
+    (okvs-in-transaction model (lambda (txn) (init txn)))
+    (let loop1 ()
+      (let ((callbacks (okvs-in-transaction model (lambda (txn) (render! txn)))))
         (wait-on-event!) ;; yields control back to the browser
-        (let ((event (string-eval-script "document.scheme")))
-          (set! model (control model callbacks event))
-          (loop)))))
+        (let loop2 ((event (recv-from-javascript))
+                    (k #f))
+          (cond
+           ((and (string=? (car event) "xhr") k)
+            (k (cadr event)))
+           ((and (string=? (car event) "xhr") (not k))
+            (error "Oops! Should not happen"))
+           ((string=? (car event) "event")
+            (when k
+              (pk "User, your wish is my command!..."))
+            (call-with-prompt
+             (lambda ()
+               (let ((new-model (update model callbacks (cadr event))))
+                 (set! model new-model)
+                 (loop1)))
+             (lambda (k obj)
+               (send-to-javascript! obj)
+               (wait-on-event!)
+(loop2 (recv-from-javascript) k))))))))))
 ```
+
+### using Gambit Scheme JavaScript backend
+
+TODO
 
 ## mixed
 
