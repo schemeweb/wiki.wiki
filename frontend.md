@@ -138,6 +138,45 @@ Here the event loop:
 (loop2 (recv-from-javascript) k))))))))))
 ```
 
+### LIPS Scheme direct usage of Preact with SXML
+
+LIPS is a JavaScript runtime library that allows using any existing JavaScript library,
+you don't need a Scheme library, which adds something because you can use JS libraries directly.
+Here is an example using PreactJS (alternative to React) with JSX syntax replaced with SXML.
+
+```scheme
+(define Component preact.Component)
+(define render preact.render)
+(define h preact.h)
+
+(define-class Button1 Component
+	(render (lambda (self props state)
+			   (sxml (button (@ (onClick (lambda (e)
+                                            (alert "Hello class Component"))))
+                                   props.name)))))
+
+(define (Button2 props)
+  (sxml (button (@ (onClick (lambda ()
+                              (alert "Hello function component"))))
+                props.name)))
+
+(render (sxml (div (@ (id "foo"))
+                   (p "Hello World")
+                   (Button1 (@ (name "me")))
+                   (Button2 (@ (name "me")))))
+        document.body)
+```
+
+SXML is macro created like this:
+
+```scheme
+(pragma->sxml h)
+```
+
+You can generate a different SXML macro with just `pragma->sxml` macro (e.g. for ReactJS).
+
+Here is the demo in action https://codepen.io/jcubic/pen/JjKbqWd
+
 ### using Gambit Scheme JavaScript backend
 
 TODO
