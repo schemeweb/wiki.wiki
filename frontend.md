@@ -152,7 +152,7 @@ Here is an example using PreactJS (alternative to React) with JSX syntax replace
 (define-class Button1 Component
 	(render (lambda (self props state)
 			   (sxml (button (@ (onClick (lambda (e)
-                                            (alert "Hello class Component"))))
+                                                       (alert "Hello class Component"))))
                                    props.name)))))
 
 (define (Button2 props)
